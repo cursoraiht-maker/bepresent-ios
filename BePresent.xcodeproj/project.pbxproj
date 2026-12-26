@@ -1,0 +1,826 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		041DCC849ACBE62A0A2604CF /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2000BDF05C8E0054AC09C1BA /* ManagedSettings.framework */; };
+		152BEF96F00DB2A7116CD68B /* BePresentShieldExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4BD1BCF041C04C8236810041 /* BePresentShieldExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1903E0D91627CFD6D9C4893D /* ScreenTimeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 689F4A6E3263E73C94F21223 /* ScreenTimeManager.swift */; };
+		194AC1D6B3867F68EB39FBCC /* RewardsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 305A3AE5F80700677227A3C2 /* RewardsView.swift */; };
+		1E1D158A61F18BE8E9689EF1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 33C9B08635C55B0B88AB4E10 /* Assets.xcassets */; };
+		26906038115B962FA38C9A37 /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2000BDF05C8E0054AC09C1BA /* ManagedSettings.framework */; };
+		295340D6F503C7C311F2188B /* BePresentReportExtension.appex in Embed ExtensionKit Extensions */ = {isa = PBXBuildFile; fileRef = 139553ADB2DC7A51ABCA0098 /* BePresentReportExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		34F2D6EB70B6B18F7B506A7E /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E33130BA3249FAE3C74C007E /* DeviceActivity.framework */; };
+		4C42165E0152F0B7DB56B065 /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2000BDF05C8E0054AC09C1BA /* ManagedSettings.framework */; };
+		6517794678A0CE1E6411DF74 /* AppModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9F9EB0E04B1EA7739773B83 /* AppModels.swift */; };
+		72B46E61C1032F4723A0470C /* ShieldConfigurationExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D0988D0B7339DFA3194E57C /* ShieldConfigurationExtension.swift */; };
+		7BDC3447CA1FFE89E387788F /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4239CF73C7CA9D69F53E82CE /* FamilyControls.framework */; };
+		7F076A683A593A9CF26B73AC /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E33130BA3249FAE3C74C007E /* DeviceActivity.framework */; };
+		7F493D29BC1E9ECAF5EC62E5 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D66F4A8D2FF39FCE0C3FD1B /* HomeView.swift */; };
+		8251FDE6D1668DE3EAA2535C /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E3ABF0397BB166C4BB7DBAB /* ProfileView.swift */; };
+		85613A9B3E889E5E41F50447 /* BePresentApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0ED2BE9FC80464A1D69043F /* BePresentApp.swift */; };
+		8D9FD545E77637BCCD03D4E2 /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E33130BA3249FAE3C74C007E /* DeviceActivity.framework */; };
+		909C7788CF34F8A6948354EC /* SessionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A9D636AB21AFE4E6F08FA6 /* SessionsView.swift */; };
+		A76D2ACD97904491A42BA709 /* SocialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1FE81181356F4990F1428D8 /* SocialView.swift */; };
+		AEB422DC40D9B9E7A3CD2C8D /* ManagedSettingsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DD36811427C52F5F4B4AED7C /* ManagedSettingsUI.framework */; };
+		BE8F03023B0D561F77C48378 /* BePresentDeviceActivityMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A5F4CD9488BEEB1DC36866E9 /* BePresentDeviceActivityMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C332E397C32AA9BCC109848B /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4239CF73C7CA9D69F53E82CE /* FamilyControls.framework */; };
+		CE5B913CC4EBCC5A0BA61869 /* BePresentReportExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E7F197CDBF7286B35CD043 /* BePresentReportExtension.swift */; };
+		D175986CBB73D325D4BB5FB6 /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4239CF73C7CA9D69F53E82CE /* FamilyControls.framework */; };
+		DA291815A7E617A7CB9F4C89 /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2000BDF05C8E0054AC09C1BA /* ManagedSettings.framework */; };
+		E8CB796806D434039D9CEFAB /* BePresentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25A1C141FC12E2831B9B0366 /* BePresentStore.swift */; };
+		FD28078E7DCC29B6372BA3E0 /* DeviceActivityMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B616DDA3C89F171E51F82CD /* DeviceActivityMonitorExtension.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		36008F323E748EC33294CE82 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D4B20451E36DD522335F58A6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 72D1EF2308BF1B0503B03546;
+			remoteInfo = BePresentDeviceActivityMonitor;
+		};
+		7EB259784B0AEAD80E20CDE4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D4B20451E36DD522335F58A6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9FC37B1271D5A87C7A3A94D5;
+			remoteInfo = BePresentReportExtension;
+		};
+		F04A3E3651634EF8C8786E6C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D4B20451E36DD522335F58A6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B986D8B9934AAEE7E4D345F7;
+			remoteInfo = BePresentShieldExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3BC4992447309348ABA35206 /* Embed ExtensionKit Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (
+				295340D6F503C7C311F2188B /* BePresentReportExtension.appex in Embed ExtensionKit Extensions */,
+			);
+			name = "Embed ExtensionKit Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C94ECCC318067222423EDB2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BE8F03023B0D561F77C48378 /* BePresentDeviceActivityMonitor.appex in Embed Foundation Extensions */,
+				152BEF96F00DB2A7116CD68B /* BePresentShieldExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		097F6A41109F772EDAA3707C /* BePresent.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BePresent.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0D66F4A8D2FF39FCE0C3FD1B /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		10E830B3CF82CA0D8DE48E2F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		12C9CACB8D36AF0E5560BCB2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		139553ADB2DC7A51ABCA0098 /* BePresentReportExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.extensionkit-extension"; includeInIndex = 0; path = BePresentReportExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		2000BDF05C8E0054AC09C1BA /* ManagedSettings.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettings.framework; path = System/Library/Frameworks/ManagedSettings.framework; sourceTree = SDKROOT; };
+		25A1C141FC12E2831B9B0366 /* BePresentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BePresentStore.swift; sourceTree = "<group>"; };
+		2D0988D0B7339DFA3194E57C /* ShieldConfigurationExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldConfigurationExtension.swift; sourceTree = "<group>"; };
+		305A3AE5F80700677227A3C2 /* RewardsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardsView.swift; sourceTree = "<group>"; };
+		3215FF52FCB259D8BF1AA22A /* BePresentReportExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BePresentReportExtension.entitlements; sourceTree = "<group>"; };
+		33C9B08635C55B0B88AB4E10 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3B616DDA3C89F171E51F82CD /* DeviceActivityMonitorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceActivityMonitorExtension.swift; sourceTree = "<group>"; };
+		4239CF73C7CA9D69F53E82CE /* FamilyControls.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FamilyControls.framework; path = System/Library/Frameworks/FamilyControls.framework; sourceTree = SDKROOT; };
+		4BD1BCF041C04C8236810041 /* BePresentShieldExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BePresentShieldExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		582D9D21C8BA8D65ADED4DC6 /* BePresentShieldExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BePresentShieldExtension.entitlements; sourceTree = "<group>"; };
+		5E3ABF0397BB166C4BB7DBAB /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		689F4A6E3263E73C94F21223 /* ScreenTimeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeManager.swift; sourceTree = "<group>"; };
+		7CBA87D0B85CAC7C3A1D8D55 /* BePresent.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BePresent.entitlements; sourceTree = "<group>"; };
+		A5A9920A7FAC4BBF422DA851 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A5F4CD9488BEEB1DC36866E9 /* BePresentDeviceActivityMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BePresentDeviceActivityMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0A9D636AB21AFE4E6F08FA6 /* SessionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionsView.swift; sourceTree = "<group>"; };
+		C4E7F197CDBF7286B35CD043 /* BePresentReportExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BePresentReportExtension.swift; sourceTree = "<group>"; };
+		C9F9EB0E04B1EA7739773B83 /* AppModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModels.swift; sourceTree = "<group>"; };
+		D1FE81181356F4990F1428D8 /* SocialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialView.swift; sourceTree = "<group>"; };
+		DD36811427C52F5F4B4AED7C /* ManagedSettingsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettingsUI.framework; path = System/Library/Frameworks/ManagedSettingsUI.framework; sourceTree = SDKROOT; };
+		E33130BA3249FAE3C74C007E /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		F0ED2BE9FC80464A1D69043F /* BePresentApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BePresentApp.swift; sourceTree = "<group>"; };
+		F83C021221FF5FEDD0D41D18 /* BePresentDeviceActivityMonitor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BePresentDeviceActivityMonitor.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		17EEA608E5684227F798B821 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F076A683A593A9CF26B73AC /* DeviceActivity.framework in Frameworks */,
+				041DCC849ACBE62A0A2604CF /* ManagedSettings.framework in Frameworks */,
+				7BDC3447CA1FFE89E387788F /* FamilyControls.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DF4C4A7F06B5352CCD7B68C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D175986CBB73D325D4BB5FB6 /* FamilyControls.framework in Frameworks */,
+				26906038115B962FA38C9A37 /* ManagedSettings.framework in Frameworks */,
+				34F2D6EB70B6B18F7B506A7E /* DeviceActivity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E57368EBAA7B5744AFD8E041 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D9FD545E77637BCCD03D4E2 /* DeviceActivity.framework in Frameworks */,
+				DA291815A7E617A7CB9F4C89 /* ManagedSettings.framework in Frameworks */,
+				C332E397C32AA9BCC109848B /* FamilyControls.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA71570E605EFE145894CB0E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C42165E0152F0B7DB56B065 /* ManagedSettings.framework in Frameworks */,
+				AEB422DC40D9B9E7A3CD2C8D /* ManagedSettingsUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0E9AB6C8102783DC0D80C607 /* Rewards */ = {
+			isa = PBXGroup;
+			children = (
+				305A3AE5F80700677227A3C2 /* RewardsView.swift */,
+			);
+			path = Rewards;
+			sourceTree = "<group>";
+		};
+		10D8344C1849DEFF7994FD6B /* BePresentShieldExtension */ = {
+			isa = PBXGroup;
+			children = (
+				582D9D21C8BA8D65ADED4DC6 /* BePresentShieldExtension.entitlements */,
+				A5A9920A7FAC4BBF422DA851 /* Info.plist */,
+				2D0988D0B7339DFA3194E57C /* ShieldConfigurationExtension.swift */,
+			);
+			path = BePresentShieldExtension;
+			sourceTree = "<group>";
+		};
+		21853F5D094566F6C72966E7 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F0ED2BE9FC80464A1D69043F /* BePresentApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		22B4A4E22FA2FA2A7BCD7546 /* BePresentDeviceActivityMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				F83C021221FF5FEDD0D41D18 /* BePresentDeviceActivityMonitor.entitlements */,
+				3B616DDA3C89F171E51F82CD /* DeviceActivityMonitorExtension.swift */,
+				10E830B3CF82CA0D8DE48E2F /* Info.plist */,
+			);
+			path = BePresentDeviceActivityMonitor;
+			sourceTree = "<group>";
+		};
+		4C45B19404D329DA8A1FA23E /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				0D66F4A8D2FF39FCE0C3FD1B /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		60548C247B55D8C7C22F8FBC /* Sessions */ = {
+			isa = PBXGroup;
+			children = (
+				B0A9D636AB21AFE4E6F08FA6 /* SessionsView.swift */,
+			);
+			path = Sessions;
+			sourceTree = "<group>";
+		};
+		67C9F2DD50558A649CE850EB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C9F9EB0E04B1EA7739773B83 /* AppModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		752CA314000D44C4B40BB6AD /* BePresent */ = {
+			isa = PBXGroup;
+			children = (
+				33C9B08635C55B0B88AB4E10 /* Assets.xcassets */,
+				7CBA87D0B85CAC7C3A1D8D55 /* BePresent.entitlements */,
+				21853F5D094566F6C72966E7 /* App */,
+				67C9F2DD50558A649CE850EB /* Models */,
+				FF828836F5BEBA878518EA77 /* Services */,
+				DAB00B2A3C4BA71C319D44C7 /* Views */,
+			);
+			path = BePresent;
+			sourceTree = "<group>";
+		};
+		B631E1217708E48BAC3F6005 /* Social */ = {
+			isa = PBXGroup;
+			children = (
+				D1FE81181356F4990F1428D8 /* SocialView.swift */,
+			);
+			path = Social;
+			sourceTree = "<group>";
+		};
+		BA9775766078654BF0609A32 /* BePresentReportExtension */ = {
+			isa = PBXGroup;
+			children = (
+				3215FF52FCB259D8BF1AA22A /* BePresentReportExtension.entitlements */,
+				C4E7F197CDBF7286B35CD043 /* BePresentReportExtension.swift */,
+				12C9CACB8D36AF0E5560BCB2 /* Info.plist */,
+			);
+			path = BePresentReportExtension;
+			sourceTree = "<group>";
+		};
+		DAB00B2A3C4BA71C319D44C7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4C45B19404D329DA8A1FA23E /* Home */,
+				F192CB10FBB2360B4D124BA9 /* Profile */,
+				0E9AB6C8102783DC0D80C607 /* Rewards */,
+				60548C247B55D8C7C22F8FBC /* Sessions */,
+				B631E1217708E48BAC3F6005 /* Social */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DE95A6046B48EA9924C95B01 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E33130BA3249FAE3C74C007E /* DeviceActivity.framework */,
+				4239CF73C7CA9D69F53E82CE /* FamilyControls.framework */,
+				2000BDF05C8E0054AC09C1BA /* ManagedSettings.framework */,
+				DD36811427C52F5F4B4AED7C /* ManagedSettingsUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F052C91A8FEB4E7187B3D573 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				097F6A41109F772EDAA3707C /* BePresent.app */,
+				A5F4CD9488BEEB1DC36866E9 /* BePresentDeviceActivityMonitor.appex */,
+				139553ADB2DC7A51ABCA0098 /* BePresentReportExtension.appex */,
+				4BD1BCF041C04C8236810041 /* BePresentShieldExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F192CB10FBB2360B4D124BA9 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				5E3ABF0397BB166C4BB7DBAB /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		F7287540348592229ACBE28D = {
+			isa = PBXGroup;
+			children = (
+				752CA314000D44C4B40BB6AD /* BePresent */,
+				22B4A4E22FA2FA2A7BCD7546 /* BePresentDeviceActivityMonitor */,
+				BA9775766078654BF0609A32 /* BePresentReportExtension */,
+				10D8344C1849DEFF7994FD6B /* BePresentShieldExtension */,
+				DE95A6046B48EA9924C95B01 /* Frameworks */,
+				F052C91A8FEB4E7187B3D573 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FF828836F5BEBA878518EA77 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				25A1C141FC12E2831B9B0366 /* BePresentStore.swift */,
+				689F4A6E3263E73C94F21223 /* ScreenTimeManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		72C4BCE41E2B66F3579D42A0 /* BePresent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 62D014A7C79586079AC38D87 /* Build configuration list for PBXNativeTarget "BePresent" */;
+			buildPhases = (
+				C8883C2C05B585BBB011AA7A /* Sources */,
+				6E8640CE643AAA71FC537161 /* Resources */,
+				7DF4C4A7F06B5352CCD7B68C /* Frameworks */,
+				3C94ECCC318067222423EDB2 /* Embed Foundation Extensions */,
+				3BC4992447309348ABA35206 /* Embed ExtensionKit Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F9300FCADF2817A596772C16 /* PBXTargetDependency */,
+				18500224C3698752DE8BBF84 /* PBXTargetDependency */,
+				EA3BC69D06FABDA4FB8C7C2F /* PBXTargetDependency */,
+			);
+			name = BePresent;
+			packageProductDependencies = (
+			);
+			productName = BePresent;
+			productReference = 097F6A41109F772EDAA3707C /* BePresent.app */;
+			productType = "com.apple.product-type.application";
+		};
+		72D1EF2308BF1B0503B03546 /* BePresentDeviceActivityMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03362F991158495EDDF67DCB /* Build configuration list for PBXNativeTarget "BePresentDeviceActivityMonitor" */;
+			buildPhases = (
+				A4761FC69F921A314B8B756C /* Sources */,
+				17EEA608E5684227F798B821 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BePresentDeviceActivityMonitor;
+			packageProductDependencies = (
+			);
+			productName = BePresentDeviceActivityMonitor;
+			productReference = A5F4CD9488BEEB1DC36866E9 /* BePresentDeviceActivityMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		9FC37B1271D5A87C7A3A94D5 /* BePresentReportExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A65E69474A6200047D4779CF /* Build configuration list for PBXNativeTarget "BePresentReportExtension" */;
+			buildPhases = (
+				ED147A40348EE14B4702EF17 /* Sources */,
+				E57368EBAA7B5744AFD8E041 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BePresentReportExtension;
+			packageProductDependencies = (
+			);
+			productName = BePresentReportExtension;
+			productReference = 139553ADB2DC7A51ABCA0098 /* BePresentReportExtension.appex */;
+			productType = "com.apple.product-type.extensionkit-extension";
+		};
+		B986D8B9934AAEE7E4D345F7 /* BePresentShieldExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 475042DA353C67079E7B3902 /* Build configuration list for PBXNativeTarget "BePresentShieldExtension" */;
+			buildPhases = (
+				E2A4BE47038DC757AE2B9ED6 /* Sources */,
+				FA71570E605EFE145894CB0E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BePresentShieldExtension;
+			packageProductDependencies = (
+			);
+			productName = BePresentShieldExtension;
+			productReference = 4BD1BCF041C04C8236810041 /* BePresentShieldExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D4B20451E36DD522335F58A6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1640;
+			};
+			buildConfigurationList = 51FF3CCB68EB72B3B8487E33 /* Build configuration list for PBXProject "BePresent" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F7287540348592229ACBE28D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F052C91A8FEB4E7187B3D573 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				72C4BCE41E2B66F3579D42A0 /* BePresent */,
+				72D1EF2308BF1B0503B03546 /* BePresentDeviceActivityMonitor */,
+				9FC37B1271D5A87C7A3A94D5 /* BePresentReportExtension */,
+				B986D8B9934AAEE7E4D345F7 /* BePresentShieldExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6E8640CE643AAA71FC537161 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E1D158A61F18BE8E9689EF1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A4761FC69F921A314B8B756C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD28078E7DCC29B6372BA3E0 /* DeviceActivityMonitorExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8883C2C05B585BBB011AA7A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6517794678A0CE1E6411DF74 /* AppModels.swift in Sources */,
+				85613A9B3E889E5E41F50447 /* BePresentApp.swift in Sources */,
+				E8CB796806D434039D9CEFAB /* BePresentStore.swift in Sources */,
+				7F493D29BC1E9ECAF5EC62E5 /* HomeView.swift in Sources */,
+				8251FDE6D1668DE3EAA2535C /* ProfileView.swift in Sources */,
+				194AC1D6B3867F68EB39FBCC /* RewardsView.swift in Sources */,
+				1903E0D91627CFD6D9C4893D /* ScreenTimeManager.swift in Sources */,
+				909C7788CF34F8A6948354EC /* SessionsView.swift in Sources */,
+				A76D2ACD97904491A42BA709 /* SocialView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E2A4BE47038DC757AE2B9ED6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				72B46E61C1032F4723A0470C /* ShieldConfigurationExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED147A40348EE14B4702EF17 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE5B913CC4EBCC5A0BA61869 /* BePresentReportExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		18500224C3698752DE8BBF84 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B986D8B9934AAEE7E4D345F7 /* BePresentShieldExtension */;
+			targetProxy = F04A3E3651634EF8C8786E6C /* PBXContainerItemProxy */;
+		};
+		EA3BC69D06FABDA4FB8C7C2F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9FC37B1271D5A87C7A3A94D5 /* BePresentReportExtension */;
+			targetProxy = 7EB259784B0AEAD80E20CDE4 /* PBXContainerItemProxy */;
+		};
+		F9300FCADF2817A596772C16 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 72D1EF2308BF1B0503B03546 /* BePresentDeviceActivityMonitor */;
+			targetProxy = 36008F323E748EC33294CE82 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		04E3C85500E158087F9867C1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BePresentReportExtension/BePresentReportExtension.entitlements;
+				DEVELOPMENT_TEAM = DSVRALKN65;
+				INFOPLIST_FILE = BePresentReportExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dev.bepresentclone.app.ReportExtension;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3308BAE95B722B22062943F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BePresentShieldExtension/BePresentShieldExtension.entitlements;
+				DEVELOPMENT_TEAM = DSVRALKN65;
+				INFOPLIST_FILE = BePresentShieldExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dev.bepresentclone.app.ShieldExtension;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4084F7D420C751D3D64DACD2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BePresent/BePresent.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = DSVRALKN65;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "BePresent Dev";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dev.bepresentclone.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		449126AA714E15B9F2BBE8DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BePresent/BePresent.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = DSVRALKN65;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "BePresent Dev";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dev.bepresentclone.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4F14589FDB4C010E3B835380 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		55FB987AC7400D34D5832FA8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		963E81E9F12B4F6036BA29A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BePresentShieldExtension/BePresentShieldExtension.entitlements;
+				DEVELOPMENT_TEAM = DSVRALKN65;
+				INFOPLIST_FILE = BePresentShieldExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dev.bepresentclone.app.ShieldExtension;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A08276229F22BA2A162CC659 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BePresentDeviceActivityMonitor/BePresentDeviceActivityMonitor.entitlements;
+				DEVELOPMENT_TEAM = DSVRALKN65;
+				INFOPLIST_FILE = BePresentDeviceActivityMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dev.bepresentclone.app.DeviceActivityMonitor;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B6C45DE0CA6A573B42F19E8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BePresentReportExtension/BePresentReportExtension.entitlements;
+				DEVELOPMENT_TEAM = DSVRALKN65;
+				INFOPLIST_FILE = BePresentReportExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dev.bepresentclone.app.ReportExtension;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BE58AC5EE06C61A90F9E0765 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BePresentDeviceActivityMonitor/BePresentDeviceActivityMonitor.entitlements;
+				DEVELOPMENT_TEAM = DSVRALKN65;
+				INFOPLIST_FILE = BePresentDeviceActivityMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dev.bepresentclone.app.DeviceActivityMonitor;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		03362F991158495EDDF67DCB /* Build configuration list for PBXNativeTarget "BePresentDeviceActivityMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE58AC5EE06C61A90F9E0765 /* Debug */,
+				A08276229F22BA2A162CC659 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		475042DA353C67079E7B3902 /* Build configuration list for PBXNativeTarget "BePresentShieldExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3308BAE95B722B22062943F7 /* Debug */,
+				963E81E9F12B4F6036BA29A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		51FF3CCB68EB72B3B8487E33 /* Build configuration list for PBXProject "BePresent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55FB987AC7400D34D5832FA8 /* Debug */,
+				4F14589FDB4C010E3B835380 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		62D014A7C79586079AC38D87 /* Build configuration list for PBXNativeTarget "BePresent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				449126AA714E15B9F2BBE8DB /* Debug */,
+				4084F7D420C751D3D64DACD2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A65E69474A6200047D4779CF /* Build configuration list for PBXNativeTarget "BePresentReportExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6C45DE0CA6A573B42F19E8F /* Debug */,
+				04E3C85500E158087F9867C1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D4B20451E36DD522335F58A6 /* Project object */;
+}

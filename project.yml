@@ -1,0 +1,90 @@
+name: BePresent
+options:
+  bundleIdPrefix: com.dev.bepresentclone
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.4"
+
+targets:
+  BePresent:
+    type: application
+    platform: iOS
+    sources:
+      - path: BePresent
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dev.bepresentclone.app
+        INFOPLIST_KEY_CFBundleDisplayName: "BePresent Dev"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_ENTITLEMENTS: BePresent/BePresent.entitlements
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - sdk: FamilyControls.framework
+        embed: false
+      - sdk: ManagedSettings.framework
+        embed: false
+      - sdk: DeviceActivity.framework
+        embed: false
+      - target: BePresentDeviceActivityMonitor
+      - target: BePresentShieldExtension
+      - target: BePresentReportExtension
+
+  BePresentDeviceActivityMonitor:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: BePresentDeviceActivityMonitor
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dev.bepresentclone.app.DeviceActivityMonitor
+        CODE_SIGN_ENTITLEMENTS: BePresentDeviceActivityMonitor/BePresentDeviceActivityMonitor.entitlements
+        SWIFT_VERSION: "5.0"
+        INFOPLIST_FILE: BePresentDeviceActivityMonitor/Info.plist
+    dependencies:
+      - sdk: DeviceActivity.framework
+        embed: false
+      - sdk: ManagedSettings.framework
+        embed: false
+      - sdk: FamilyControls.framework
+        embed: false
+
+  BePresentShieldExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: BePresentShieldExtension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dev.bepresentclone.app.ShieldExtension
+        CODE_SIGN_ENTITLEMENTS: BePresentShieldExtension/BePresentShieldExtension.entitlements
+        SWIFT_VERSION: "5.0"
+        INFOPLIST_FILE: BePresentShieldExtension/Info.plist
+    dependencies:
+      - sdk: ManagedSettings.framework
+        embed: false
+      - sdk: ManagedSettingsUI.framework
+        embed: false
+
+  BePresentReportExtension:
+    type: extensionkit-extension
+    platform: iOS
+    sources:
+      - path: BePresentReportExtension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dev.bepresentclone.app.ReportExtension
+        CODE_SIGN_ENTITLEMENTS: BePresentReportExtension/BePresentReportExtension.entitlements
+        SWIFT_VERSION: "5.0"
+        INFOPLIST_FILE: BePresentReportExtension/Info.plist
+    dependencies:
+      - sdk: DeviceActivity.framework
+        embed: false
+      - sdk: ManagedSettings.framework
+        embed: false
+      - sdk: FamilyControls.framework
+        embed: false
